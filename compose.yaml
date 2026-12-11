@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    image: ci-cd-demo:local
+    ports:
+      - "3000:3000"
+    restart: unless-stopped

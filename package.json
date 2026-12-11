@@ -1,0 +1,13 @@
+{
+  "name": "ci-cd-docker-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Node.js service for a Docker and GitHub Actions CI/CD demo",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
