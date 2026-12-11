@@ -2,6 +2,8 @@
 
 A small, dependency-free Node.js web app used to demonstrate continuous integration and container builds.
 
+The completed one-page project report is available here: [project-report.pdf](project-report.pdf).
+
 ## What the pipeline does
 
 On every pull request and every push to `main`, GitHub Actions checks out the code, runs the automated tests, and builds a Docker image. A failed test stops the workflow before the image build. The image is built on the GitHub-hosted runner; publishing it to Docker Hub is an optional extension requiring repository secrets.
